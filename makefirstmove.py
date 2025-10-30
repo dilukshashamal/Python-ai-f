@@ -18,6 +18,7 @@
 # car2.drive()
 
 class Employee:
+
     def __init__(self, name, salary):
         self.name = name
         self.salary = salary
@@ -25,17 +26,24 @@ class Employee:
     def show_info(self):
         print(f"Name: {self.name}, salary: {self.salary}")
 
+
 class Manager(Employee):
     def __init__(self, name, salary, team_size):
-        super().__init__(name, salary)   # call parent constructor
+        super().__init__(name, salary)   
         self.team_size = team_size
 
+    
     def show_info(self):
-        super().show_info()              # call parent method
-        print(f"Team Size: {self.team_size}")
+        super().show_info()
+        print(f"Team size: {self.team_size}")
 
-m = Manager("John",80000, 6)
-m.show_info()   
+
+m = Manager("John", 80000, 10)
+m.show_info()
+
+
+
+
 
         
 
