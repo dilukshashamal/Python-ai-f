@@ -9,3 +9,22 @@
 
 # square = [i*i for i in range(5)]
 # print(square)
+
+# class Car:
+#     def __init__(self, brand, model):
+#         self.brand = brand
+#         self.model = model
+    
+#     def show(self):
+#         return f"{self.brand} and {self.model}"
+
+# car1 = Car('Toyota','Corolla')
+# print(car1.show())
+
+# num = [1,2,3,4,5]
+# print(num[::-1])
+
+# from collections import Counter
+
+# lst = ["a", "b", "a", "c", "b", "a"]
+# print(Counter(lst))
