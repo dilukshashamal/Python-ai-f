@@ -28,3 +28,16 @@
 
 # lst = ["a", "b", "a", "c", "b", "a"]
 # print(Counter(lst))
+
+# for i in range(5):
+#     print(i)
+
+# for num in range(10):
+#     if num % 2 == 0:
+#         print(num, "is even")
+
+# for i in range(3):
+#     count = i+1
+#     for j in range(count):
+#         print("*", end="")
+#     print()
